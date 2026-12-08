@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.yns_w.priereadhkarcoran",
+      "sha256_cert_fingerprints": [
+        "E6:FE:02:D9:14:A6:F2:FD:C4:07:A6:07:5F:FA:98:1D:93:34:51:24:E3:2B:A0:18:A7:88:0E:1A:8B:B4:53:3D"
+      ]
+    }
+  }
+]
